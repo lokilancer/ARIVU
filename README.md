@@ -2,21 +2,23 @@
 
 **Sri Lankan G.C.E. Advanced Level learning platform · Tamil medium**
 
-ARIVU is a GitHub Pages-friendly static learning website for:
+ARIVU is a Tamil-first learning website for:
 - Combined Mathematics (Combined Mathematics I & II)
 - Physics
 - Chemistry
 
 ## Current build
 
-- Responsive Tamil-first interface
-- Three subject syllabus maps with topic navigation
-- Search across subjects and topic titles
-- Starter teaching lessons for Real Numbers, Measurement and Atomic Structure
+- Responsive Tamil-first interface, subject navigation and topic search
+- Syllabus maps for all three subjects
+- Nine authored starter lessons with explanations, learning objectives, key formulae, worked examples, common-error notes and self-check questions:
+  - Combined Mathematics: Real Numbers, Functions, Angle Measurement
+  - Physics: Measurement, Kinematics, Oscillations and Waves
+  - Chemistry: Atomic Structure, Bonding and Structure, Chemical Calculations
 - Lesson completion tracking using browser local storage
 - Short quizzes with instant feedback
 - Dark mode
-- Links to National Institute of Education (NIE) syllabus documents
+- Links to NIE syllabus documents and the NIE Tamil-medium learning-materials index
 
 ## Run locally
 
@@ -31,7 +33,7 @@ Open `index.html` in a browser, or serve the folder with any static web server.
 
 ## Content status — read this
 
-The syllabus maps are navigation coverage, **not a claim that every topic already has a complete lesson**. Three starter lessons are currently written. Remaining topics are clearly marked as awaiting full teaching content. Each complete lesson is intended to include:
+The nine lessons listed above contain original introductory teaching material. **The remaining syllabus topics are still topic-map entries and are not yet complete lessons.** A complete lesson should include:
 - Learning objectives and prerequisites
 - Detailed Tamil explanations and definitions
 - Formulae, symbols and SI units where applicable
@@ -40,15 +42,14 @@ The syllabus maps are navigation coverage, **not a claim that every topic alread
 - Common mistakes and exam technique
 - Graded exercises, answers and A/L-style questions
 
-Content must be checked against the current NIE syllabus and official resource books before being marked complete.
+The content is supplementary learning material, not an official NIE publication. Check the current NIE syllabus, teachers' guides and official resource books for the authoritative scope and terminology. The syllabus documents linked below are the 2017 implementation versions found during project setup; check NIE for revisions.
 
-## Official syllabus references
+## Official references
 
 - [NIE Combined Mathematics syllabus](https://nie.lk/pdffiles/tg/eAL_Syl%20ComMaths.pdf)
 - [NIE Physics syllabus](https://www.nie.lk/pdffiles/tg/AL_Syl%20Physics.pdf)
 - [NIE Chemistry syllabus](https://www.nie.lk/pdffiles/tg/AL_Syl%20Chemistry.pdf)
-
-The linked syllabuses are the 2017 implementation documents found during the initial project setup. Check NIE for any newer revisions before relying on them as the latest curriculum.
+- [NIE Tamil-medium learning materials](https://nie.lk/showom3)
 
 ## Project structure
 
@@ -57,9 +58,10 @@ index.html
 assets/
   styles.css
   app.js
+  lessons.js
 README.md
 ```
 
 ## License and attribution
 
-Educational explanations and examples should be original or appropriately attributed. Do not upload copyrighted textbooks or past-paper scans without permission.
+Educational explanations and examples in this repository are original project content. Official resources are linked for reference; do not redistribute copyrighted textbooks or scans without permission.
