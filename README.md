@@ -6,11 +6,11 @@ ARIVU is a Tamil-first learning website for Combined Mathematics, Physics and Ch
 
 ## Current authored lesson library
 
-There are **15 authored lessons** with Tamil explanations, learning objectives, core concepts, formulae, worked examples, common-error notes and self-check questions.
+There are **14 authored lessons** with Tamil explanations, learning objectives, core concepts, formulae, worked examples, common-error notes and self-check questions.
 
 - **Combined Mathematics (5):** மெய்யெண்கள்; சார்புகள்; கோண அளவீடுகள்; கார்டீசியன் ஆயத்தொலைவு முறை மற்றும் நேர்கோடு; முக்கோணவியல் சார்புகள்.
 - **Physics (5):** அளவீடு; இயக்கவியல்; அலைவுகளும் அலைகளும்; வெப்பவியல்; ஈர்ப்புப் புலம்.
-- **Chemistry (5):** அணுக்கட்டமைப்பு; பிணைப்பும் கட்டமைப்பும்; இரசாயனக் கணிப்பீடுகள்; வாயு நிலை; (the remaining chemistry topics are still syllabus-map entries).
+- **Chemistry (4):** அணுக்கட்டமைப்பு; பிணைப்பும் கட்டமைப்பும்; இரசாயனக் கணிப்பீடுகள்; வாயு நிலை; (the remaining chemistry topics are still syllabus-map entries).
 
 ## Website features
 
